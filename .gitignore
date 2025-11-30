@@ -14,4 +14,19 @@ mysql/**
 !/pgadmin/.gitkeep
 /postgres/data/
 /nginx/conf.d/10-variables.conf
-/nginx/conf.d/certs/nginx-selfsigned-cert.key
+
+# SSL certificates
+/nginx/certs/*.pem
+/nginx/certs/*.crt
+/nginx/certs/*.key
+/nginx/certs/*.csr
+
+/nginx/conf.d/certs/*.pem
+/nginx/conf.d/certs/*.crt
+/nginx/conf.d/certs/*.key
+/nginx/conf.d/certs/*.csr
+
+!/nginx/README.md
+
+# Supabase data
+/supabase/data/
